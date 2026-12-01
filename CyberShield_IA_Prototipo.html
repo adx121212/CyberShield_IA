@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CyberShield IA | Prototipo conceptual</title>
+<style>
+:root{--navy:#101a32;--navy2:#172747;--blue:#4b91e8;--violet:#8174dc;--ink:#18243a;--muted:#69778e;--bg:#f3f6fb;--line:#e3e9f2;--red:#c94b5b;--green:#26845c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Arial,Helvetica,sans-serif;color:var(--ink)}
+header{background:linear-gradient(120deg,var(--navy),#243d70);color:white;padding:24px 5vw}
+.brand{display:flex;align-items:center;gap:14px}.shield{width:52px;height:52px;border-radius:15px;background:#294b80;display:grid;place-items:center;font-size:27px}
+.brand h1{margin:0;font-size:24px}.brand small{color:#c6d6f0;letter-spacing:1.2px}
+header p{margin:18px 0 0;color:#d8e4f6}
+main{max-width:1100px;margin:28px auto;padding:0 20px}
+.notice{background:#fff6df;border:1px solid #f0d99d;color:#72551a;padding:12px 15px;border-radius:10px;font-size:13px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:white;border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 4px 16px #1727470a}
+.card h2{font-size:17px;margin:0 0 16px}.metric{font-size:30px;font-weight:700;margin:5px 0}.muted{color:var(--muted);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}
+.kpi{background:#f6f8fc;border-radius:11px;padding:14px}.kpi strong{display:block;font-size:23px}.kpi span{font-size:12px;color:var(--muted)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.pill{font-size:11px;padding:5px 9px;border-radius:20px;background:#e9f1ff;color:#285a9e;font-weight:700}
+textarea{width:100%;min-height:110px;border:1px solid #d7dfeb;border-radius:10px;padding:12px;font:14px Arial;resize:vertical}
+label{display:block;font-size:12px;color:var(--muted);font-weight:bold;margin:12px 0 7px}
+input{width:100%;padding:11px;border:1px solid #d7dfeb;border-radius:9px}
+button{background:var(--navy2);color:white;border:0;border-radius:9px;padding:11px 16px;font-weight:bold;margin-top:12px;cursor:default}
+.result{border:1px solid #f0c6cb;background:#fff5f6;border-radius:11px;padding:15px;margin-top:15px}
+.result h3{color:var(--red);margin:0 0 8px}.result ul{margin-bottom:0;padding-left:20px;font-size:13px;line-height:1.7}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:28px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.kpis{grid-template-columns:1fr}.brand h1{font-size:20px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><div class="shield">🛡</div><div><h1>CyberShield IA</h1><small>INTELLIGENT PHISHING DETECTION</small></div></div>
+ <p>Tu seguridad digital comienza con la prevención.</p>
+</header>
+<main>
+ <div class="notice"><strong>Prototipo demostrativo:</strong> esta interfaz es estática y no analiza mensajes realmente. Las cifras y el caso de ejemplo son ficticios.</div>
+ <section class="card" style="margin-bottom:16px">
+  <h2>Panel de seguridad</h2>
+  <div class="kpis">
+   <div class="kpi"><strong>128</strong><span>Mensajes analizados · ejemplo</span></div>
+   <div class="kpi"><strong>18</strong><span>Alertas sospechosas · ejemplo</span></div>
+   <div class="kpi"><strong>4</strong><span>Revisiones pendientes · ejemplo</span></div>
+  </div>
+  <div class="row"><span>🔎 &nbsp; Analizar mensaje</span><span class="pill">Módulo principal</span></div>
+  <div class="row"><span>🕘 &nbsp; Historial de análisis</span><span class="muted">Consulta ilustrativa</span></div>
+  <div class="row"><span>📊 &nbsp; Estadísticas</span><span class="muted">Resumen general</span></div>
+ </section>
+ <div class="grid">
+  <section class="card">
+   <h2>Nuevo análisis</h2>
+   <label>REMITENTE (EJEMPLO)</label><input value="soporte@cuenta-verificacion.example" readonly>
+   <label>ASUNTO</label><input value="Verificación urgente de cuenta" readonly>
+   <label>CONTENIDO DEL MENSAJE</label>
+   <textarea readonly>Se solicita verificar la cuenta mediante un enlace externo y proporcionar información personal.</textarea>
+   <button type="button">Ejemplo visual — sin funcionalidad</button>
+  </section>
+  <section class="card">
+   <h2>Resultado ilustrativo</h2>
+   <div class="result">
+    <span class="pill" style="background:#fde7e9;color:#a52f40">ALERTA DE EJEMPLO</span>
+    <h3 style="margin-top:12px">Posible intento de phishing</h3>
+    <p class="muted">Nivel de sospecha: alto (dato ficticio)</p>
+    <strong>Señales identificadas</strong>
+    <ul>
+     <li>Solicitud urgente de información.</li>
+     <li>Dirección del remitente no verificada.</li>
+     <li>Presencia de un enlace externo.</li>
+    </ul>
+   </div>
+   <p class="muted" style="line-height:1.6">Recomendación: no proporcionar información personal y verificar el remitente mediante un canal oficial. Un resultado automatizado no garantiza que un mensaje sea seguro o peligroso.</p>
+  </section>
+ </div>
+</main>
+<footer>CyberShield IA · Modelo conceptual no funcional · Proyecto académico</footer>
+</body></html>
